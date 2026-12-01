@@ -7,7 +7,8 @@ without a new version of the app.
 
 `catalogue.json` is one JSON file. It lists each model the app knows about: its name, what it is good at, its
 size, the exact model file the app uses (the Q4_K_M build, with its size and checksum), the makers' published
-scores with links, and the speed and energy we measured on our own test laptop.
+scores and short tags (such as coding or tool calling), each checked against the maker's own page and linked to
+it, and the speed and energy we measured on our own test laptop.
 
 It holds only public facts about the models and our own measurements (from our test laptop). It holds nothing
 about the PC of anyone using the app.

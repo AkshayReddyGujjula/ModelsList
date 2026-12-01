@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "serial": 1,
-  "generated_at": "2026-11-30T21:00:00Z",
+  "serial": 2,
+  "generated_at": "2026-12-01T22:30:00Z",
   "models": [
     {
       "id": "ibm-granite/granite-4.2-3b",
@@ -131,7 +131,131 @@
         }
       },
       "review": "reviewed",
-      "default": true
+      "default": true,
+      "benchmarks": [
+        {
+          "test": "mmlu-pro",
+          "version": null,
+          "name": "MMLU-Pro",
+          "score": "67.84",
+          "value": 67.84,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-3b#evaluation-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "livecodebench",
+          "version": "v6",
+          "name": "LiveCodeBench v6",
+          "score": "69.71",
+          "value": 69.71,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-3b#evaluation-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "gpqa",
+          "version": null,
+          "name": "GPQA",
+          "score": "54.80",
+          "value": 54.8,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-3b#evaluation-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "aime",
+          "version": "2025",
+          "name": "AIME 2025",
+          "score": "78.33",
+          "value": 78.33,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-3b#evaluation-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "arena-hard",
+          "version": "v2",
+          "name": "Arena-Hard v2",
+          "score": "34.96",
+          "value": 34.96,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-3b#evaluation-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "bfcl",
+          "version": "v4",
+          "name": "BFCL v4",
+          "score": "52.41",
+          "value": 52.41,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-3b#evaluation-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        }
+      ],
+      "tags": [
+        {
+          "id": "coding",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-3b",
+          "quote": "Native chain-of-thought that significantly improves performance on math, coding, and complex multi-step problems.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "maths",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-3b",
+          "quote": "…math, coding, and complex multi-step problems.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "tool-calling",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-3b",
+          "quote": "Reasoning-Augmented Tool Calling: The model reasons about which tools to invoke and why",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "multilingual",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-3b",
+          "quote": "Tested Languages | English, German, Spanish, French, Japanese, Portuguese, Arabic, Czech, Italian, Korean, Dutch, Chinese",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "long-context",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-3b",
+          "quote": "Context Length | Natively Supports 128K (Long-context extension to 512K)",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "commercial-use",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-3b",
+          "quote": "Apache 2.0",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "thinking-mode",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-3b",
+          "quote": "Reasoning Mode | Built-in `<think>...</think>` chain-of-thought",
+          "read_on": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "ibm-granite/granite-4.2-8b",
@@ -175,7 +299,7 @@
         },
         {
           "label": "Coding",
-          "reason": "IBM lists code generation among its main uses (LiveCodeBench v6 73.24, maker-reported)."
+          "reason": "IBM lists code generation among its main uses."
         },
         {
           "label": "Chat",
@@ -237,7 +361,131 @@
         }
       },
       "review": "reviewed",
-      "default": false
+      "default": false,
+      "benchmarks": [
+        {
+          "test": "mmlu-pro",
+          "version": null,
+          "name": "MMLU-Pro",
+          "score": "74.04",
+          "value": 74.04,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-8b#evaluation-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "livecodebench",
+          "version": "v6",
+          "name": "LiveCodeBench v6",
+          "score": "73.24",
+          "value": 73.24,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-8b#evaluation-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "gpqa",
+          "version": null,
+          "name": "GPQA",
+          "score": "64.14",
+          "value": 64.14,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-8b#evaluation-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "aime",
+          "version": "2025",
+          "name": "AIME 2025",
+          "score": "86.67",
+          "value": 86.67,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-8b#evaluation-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "arena-hard",
+          "version": "v2",
+          "name": "Arena-Hard v2",
+          "score": "65.19",
+          "value": 65.19,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-8b#evaluation-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "bfcl",
+          "version": "v4",
+          "name": "BFCL v4",
+          "score": "52.39",
+          "value": 52.39,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-8b#evaluation-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        }
+      ],
+      "tags": [
+        {
+          "id": "coding",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-8b",
+          "quote": "Native chain-of-thought that significantly improves performance on math, coding, and complex multi-step problems.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "maths",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-8b",
+          "quote": "…math, coding, and complex multi-step problems.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "tool-calling",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-8b",
+          "quote": "Reasoning-Augmented Tool Calling: The model reasons about which tools to invoke and why",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "multilingual",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-8b",
+          "quote": "Tested Languages | English, German, Spanish, French, Japanese, Portuguese, Arabic, Czech, Italian, Korean, Dutch, Chinese",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "long-context",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-8b",
+          "quote": "Context Length | Natively Supports 128K (Long-context extension to 512K)",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "commercial-use",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-8b",
+          "quote": "Apache 2.0",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "thinking-mode",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.2-8b",
+          "quote": "Reasoning Mode | Built-in `<think>...</think>` chain-of-thought",
+          "read_on": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "ibm-granite/granite-4.1-3b",
@@ -289,7 +537,7 @@
         },
         {
           "label": "Coding",
-          "reason": "Code tasks and fill-in-the-middle completion are listed uses (HumanEval 81.71, maker-reported)."
+          "reason": "Code tasks and fill-in-the-middle completion are listed uses."
         }
       ],
       "inputs": [
@@ -346,7 +594,113 @@
         }
       },
       "review": "reviewed",
-      "default": false
+      "default": false,
+      "benchmarks": [
+        {
+          "test": "mmmlu",
+          "version": null,
+          "name": "MMMLU",
+          "score": "57.61",
+          "value": 57.61,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "5-shot",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-3b",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "mmlu-pro",
+          "version": null,
+          "name": "MMLU-Pro",
+          "score": "49.83",
+          "value": 49.83,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "5-shot, CoT",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-3b",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "gpqa",
+          "version": null,
+          "name": "GPQA",
+          "score": "31.70",
+          "value": 31.7,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "0-shot, CoT",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-3b",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "include",
+          "version": null,
+          "name": "INCLUDE",
+          "score": "52.05",
+          "value": 52.05,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "5-shot",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-3b",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "gsm8k",
+          "version": null,
+          "name": "GSM8K",
+          "score": "86.88",
+          "value": 86.88,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "8-shot",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-3b",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "mmlu",
+          "version": null,
+          "name": "MMLU",
+          "score": "67.02",
+          "value": 67.02,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "5-shot",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-3b",
+          "read_on": "2026-12-01"
+        }
+      ],
+      "tags": [
+        {
+          "id": "coding",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-3b",
+          "quote": "Code related tasks",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "tool-calling",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-3b",
+          "quote": "enhanced tool calling capabilities",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "multilingual",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-3b",
+          "quote": "Multilingual dialog use cases",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "long-context",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-3b",
+          "quote": "long-context instruct model",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "commercial-use",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-3b",
+          "quote": "Apache 2.0",
+          "read_on": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "ibm-granite/granite-4.1-8b",
@@ -397,7 +751,7 @@
         },
         {
           "label": "Coding",
-          "reason": "Code tasks and fill-in-the-middle completion are listed uses (HumanEval 85.37, maker-reported)."
+          "reason": "Code tasks and fill-in-the-middle completion are listed uses."
         }
       ],
       "inputs": [
@@ -430,7 +784,113 @@
         "repair": null
       },
       "review": "reviewed",
-      "default": false
+      "default": false,
+      "benchmarks": [
+        {
+          "test": "mmmlu",
+          "version": null,
+          "name": "MMMLU",
+          "score": "64.84",
+          "value": 64.84,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "5-shot",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "mmlu-pro",
+          "version": null,
+          "name": "MMLU-Pro",
+          "score": "55.99",
+          "value": 55.99,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "5-shot, CoT",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "gpqa",
+          "version": null,
+          "name": "GPQA",
+          "score": "41.96",
+          "value": 41.96,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "0-shot, CoT",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "include",
+          "version": null,
+          "name": "INCLUDE",
+          "score": "58.89",
+          "value": 58.89,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "5-shot",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "gsm8k",
+          "version": null,
+          "name": "GSM8K",
+          "score": "92.49",
+          "value": 92.49,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "8-shot",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "mmlu",
+          "version": null,
+          "name": "MMLU",
+          "score": "73.84",
+          "value": 73.84,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "5-shot",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+          "read_on": "2026-12-01"
+        }
+      ],
+      "tags": [
+        {
+          "id": "coding",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+          "quote": "Code related tasks",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "tool-calling",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+          "quote": "enhanced tool calling capabilities",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "multilingual",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+          "quote": "Multilingual dialog use cases",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "long-context",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+          "quote": "long-context instruct model",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "commercial-use",
+          "source_url": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+          "quote": "Apache 2.0",
+          "read_on": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "Qwen/Qwen3.5-2B",
@@ -517,7 +977,119 @@
         "repair": null
       },
       "review": "reviewed",
-      "default": false
+      "default": false,
+      "benchmarks": [
+        {
+          "test": "mmmlu",
+          "version": null,
+          "name": "MMMLU",
+          "score": "56.9",
+          "value": 56.9,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Non-thinking mode (from the card's section heading); shots not stated",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-2B#benchmark-results",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "mmlu-pro",
+          "version": null,
+          "name": "MMLU-Pro",
+          "score": "55.3",
+          "value": 55.3,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Non-thinking mode (from the card's section heading); shots not stated",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-2B#benchmark-results",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "gpqa",
+          "version": null,
+          "name": "GPQA",
+          "score": "51.6",
+          "value": 51.6,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Thinking mode (from the card's section heading); shots not stated",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-2B#benchmark-results",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "ifeval",
+          "version": null,
+          "name": "IFEval",
+          "score": "61.2",
+          "value": 61.2,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Non-thinking mode (from the card's section heading); shots not stated",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-2B#benchmark-results",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "include",
+          "version": null,
+          "name": "INCLUDE",
+          "score": "55.4",
+          "value": 55.4,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Thinking mode (from the card's section heading); shots not stated",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-2B#benchmark-results",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "c-eval",
+          "version": null,
+          "name": "C-Eval",
+          "score": "65.2",
+          "value": 65.2,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Non-thinking mode (from the card's section heading); shots not stated",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-2B#benchmark-results",
+          "read_on": "2026-12-01"
+        }
+      ],
+      "tags": [
+        {
+          "id": "tool-calling",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-2B",
+          "quote": "Qwen3.5 excels in tool calling capabilities.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "multilingual",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-2B",
+          "quote": "Expanded support to 201 languages and dialects",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "vision",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-2B",
+          "quote": "Type: Causal Language Model with Vision Encoder",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "long-context",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-2B",
+          "quote": "Context Length: 262,144 natively",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "commercial-use",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-2B",
+          "quote": "license: apache-2.0",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "thinking-mode",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-2B",
+          "quote": "Qwen3.5 models support both non-thinking and thinking mode",
+          "read_on": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "Qwen/Qwen3.5-4B",
@@ -562,7 +1134,7 @@
         },
         {
           "label": "Coding",
-          "reason": "Qwen highlights coding and agents (LiveCodeBench v6 55.8, maker-reported)."
+          "reason": "Qwen highlights coding and agents."
         },
         {
           "label": "Chat",
@@ -644,7 +1216,125 @@
         }
       },
       "review": "reviewed",
-      "default": false
+      "default": false,
+      "benchmarks": [
+        {
+          "test": "mmmlu",
+          "version": null,
+          "name": "MMMLU",
+          "score": "76.1",
+          "value": 76.1,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "mmlu-pro",
+          "version": null,
+          "name": "MMLU-Pro",
+          "score": "79.1",
+          "value": 79.1,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "livecodebench",
+          "version": "v6",
+          "name": "LiveCodeBench v6",
+          "score": "55.8",
+          "value": 55.8,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "gpqa",
+          "version": "diamond",
+          "name": "GPQA Diamond",
+          "score": "76.2",
+          "value": 76.2,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "ifeval",
+          "version": null,
+          "name": "IFEval",
+          "score": "89.8",
+          "value": 89.8,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "include",
+          "version": null,
+          "name": "INCLUDE",
+          "score": "71.0",
+          "value": 71.0,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        }
+      ],
+      "tags": [
+        {
+          "id": "tool-calling",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+          "quote": "Qwen3.5 excels in tool calling capabilities.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "multilingual",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+          "quote": "Expanded support to 201 languages and dialects",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "vision",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+          "quote": "Type: Causal Language Model with Vision Encoder",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "long-context",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+          "quote": "Context Length: 262,144 natively and extensible up to 1,010,000 tokens.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "commercial-use",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+          "quote": "license: apache-2.0",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "thinking-mode",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+          "quote": "Qwen3.5 models operate in thinking mode by default",
+          "read_on": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "Qwen/Qwen3.5-9B",
@@ -688,7 +1378,7 @@
         },
         {
           "label": "Coding",
-          "reason": "Qwen highlights coding and agents (LiveCodeBench v6 65.6, maker-reported)."
+          "reason": "Qwen highlights coding and agents."
         },
         {
           "label": "Chat",
@@ -734,7 +1424,125 @@
         "repair": null
       },
       "review": "reviewed",
-      "default": false
+      "default": false,
+      "benchmarks": [
+        {
+          "test": "mmmlu",
+          "version": null,
+          "name": "MMMLU",
+          "score": "81.2",
+          "value": 81.2,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-9B#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "mmlu-pro",
+          "version": null,
+          "name": "MMLU-Pro",
+          "score": "82.5",
+          "value": 82.5,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-9B#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "livecodebench",
+          "version": "v6",
+          "name": "LiveCodeBench v6",
+          "score": "65.6",
+          "value": 65.6,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-9B#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "gpqa",
+          "version": "diamond",
+          "name": "GPQA Diamond",
+          "score": "81.7",
+          "value": 81.7,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-9B#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "ifeval",
+          "version": null,
+          "name": "IFEval",
+          "score": "91.5",
+          "value": 91.5,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-9B#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        },
+        {
+          "test": "include",
+          "version": null,
+          "name": "INCLUDE",
+          "score": "75.6",
+          "value": 75.6,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-9B#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. This model thinks by default."
+        }
+      ],
+      "tags": [
+        {
+          "id": "tool-calling",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+          "quote": "Qwen3.5 excels in tool calling capabilities.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "multilingual",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+          "quote": "Expanded support to 201 languages and dialects",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "vision",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+          "quote": "Type: Causal Language Model with Vision Encoder",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "long-context",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+          "quote": "Context Length: 262,144 natively and extensible up to 1,010,000 tokens.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "commercial-use",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+          "quote": "license: apache-2.0",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "thinking-mode",
+          "source_url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+          "quote": "Qwen3.5 models operate in thinking mode by default",
+          "read_on": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "google/gemma-4-E2B-it",
@@ -839,7 +1647,131 @@
         }
       },
       "review": "reviewed",
-      "default": false
+      "default": false,
+      "benchmarks": [
+        {
+          "test": "mmmlu",
+          "version": null,
+          "name": "MMMLU",
+          "score": "67.4",
+          "value": 67.4,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/google/gemma-4-E2B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        },
+        {
+          "test": "livecodebench",
+          "version": "v6",
+          "name": "LiveCodeBench v6",
+          "score": "44.0",
+          "value": 44.0,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/google/gemma-4-E2B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        },
+        {
+          "test": "gpqa",
+          "version": "diamond",
+          "name": "GPQA Diamond",
+          "score": "43.4",
+          "value": 43.4,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/google/gemma-4-E2B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        },
+        {
+          "test": "aime",
+          "version": "2026",
+          "name": "AIME 2026",
+          "score": "37.5",
+          "value": 37.5,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "No tools",
+          "source_url": "https://huggingface.co/google/gemma-4-E2B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        },
+        {
+          "test": "big-bench-extra-hard",
+          "version": null,
+          "name": "BIG-Bench Extra Hard",
+          "score": "21.9",
+          "value": 21.9,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/google/gemma-4-E2B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        },
+        {
+          "test": "covost",
+          "version": null,
+          "name": "CoVoST",
+          "score": "33.47",
+          "value": 33.47,
+          "unit": "points",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/google/gemma-4-E2B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        }
+      ],
+      "tags": [
+        {
+          "id": "coding",
+          "source_url": "https://huggingface.co/google/gemma-4-E2B-it",
+          "quote": "Coding – Code generation, completion, and correction.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "tool-calling",
+          "source_url": "https://huggingface.co/google/gemma-4-E2B-it",
+          "quote": "Function Calling – Native support for structured tool use, enabling agentic workflows.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "multilingual",
+          "source_url": "https://huggingface.co/google/gemma-4-E2B-it",
+          "quote": "Multilingual – Out-of-the-box support for 35+ languages, pre-trained on 140+ languages.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "vision",
+          "source_url": "https://huggingface.co/google/gemma-4-E2B-it",
+          "quote": "Gemma 4 models are multimodal, handling text and image input ... and generating text output",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "long-context",
+          "source_url": "https://huggingface.co/google/gemma-4-E2B-it",
+          "quote": "Context Length: 128K tokens",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "commercial-use",
+          "source_url": "https://huggingface.co/google/gemma-4-E2B-it",
+          "quote": "License: Apache 2.0",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "thinking-mode",
+          "source_url": "https://huggingface.co/google/gemma-4-E2B-it",
+          "quote": "Thinking – Built-in reasoning mode that lets the model think step-by-step before answering.",
+          "read_on": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "google/gemma-4-E4B-it",
@@ -888,7 +1820,7 @@
         },
         {
           "label": "Coding",
-          "reason": "Coding is a listed capability (LiveCodeBench v6 52.0%, maker-reported)."
+          "reason": "Coding is a listed capability."
         }
       ],
       "inputs": [
@@ -948,7 +1880,131 @@
         }
       },
       "review": "reviewed",
-      "default": false
+      "default": false,
+      "benchmarks": [
+        {
+          "test": "mmmlu",
+          "version": null,
+          "name": "MMMLU",
+          "score": "76.6",
+          "value": 76.6,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/google/gemma-4-E4B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        },
+        {
+          "test": "livecodebench",
+          "version": "v6",
+          "name": "LiveCodeBench v6",
+          "score": "52.0",
+          "value": 52.0,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/google/gemma-4-E4B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        },
+        {
+          "test": "gpqa",
+          "version": "diamond",
+          "name": "GPQA Diamond",
+          "score": "58.6",
+          "value": 58.6,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/google/gemma-4-E4B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        },
+        {
+          "test": "aime",
+          "version": "2026",
+          "name": "AIME 2026",
+          "score": "42.5",
+          "value": 42.5,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "No tools",
+          "source_url": "https://huggingface.co/google/gemma-4-E4B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        },
+        {
+          "test": "big-bench-extra-hard",
+          "version": null,
+          "name": "BIG-Bench Extra Hard",
+          "score": "33.1",
+          "value": 33.1,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/google/gemma-4-E4B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        },
+        {
+          "test": "covost",
+          "version": null,
+          "name": "CoVoST",
+          "score": "35.54",
+          "value": 35.54,
+          "unit": "points",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/google/gemma-4-E4B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        }
+      ],
+      "tags": [
+        {
+          "id": "coding",
+          "source_url": "https://huggingface.co/google/gemma-4-E4B-it",
+          "quote": "Coding – Code generation, completion, and correction.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "tool-calling",
+          "source_url": "https://huggingface.co/google/gemma-4-E4B-it",
+          "quote": "Function Calling – Native support for structured tool use, enabling agentic workflows.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "multilingual",
+          "source_url": "https://huggingface.co/google/gemma-4-E4B-it",
+          "quote": "Multilingual – Out-of-the-box support for 35+ languages, pre-trained on 140+ languages.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "vision",
+          "source_url": "https://huggingface.co/google/gemma-4-E4B-it",
+          "quote": "Gemma 4 models are multimodal, handling text and image input ... and generating text output",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "long-context",
+          "source_url": "https://huggingface.co/google/gemma-4-E4B-it",
+          "quote": "Context Length: 128K tokens",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "commercial-use",
+          "source_url": "https://huggingface.co/google/gemma-4-E4B-it",
+          "quote": "License: Apache 2.0",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "thinking-mode",
+          "source_url": "https://huggingface.co/google/gemma-4-E4B-it",
+          "quote": "Thinking – Built-in reasoning mode that lets the model think step-by-step before answering.",
+          "read_on": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "google/gemma-4-12B-it",
@@ -988,11 +2044,11 @@
       "good_at": [
         {
           "label": "Reasoning",
-          "reason": "Switchable thinking mode (AIME 2026 without tools 77.5%, maker-reported)."
+          "reason": "Switchable thinking mode."
         },
         {
           "label": "Coding",
-          "reason": "Coding is a listed capability (LiveCodeBench v6 72.0%, maker-reported)."
+          "reason": "Coding is a listed capability."
         },
         {
           "label": "Knowledge work",
@@ -1043,7 +2099,131 @@
         "repair": null
       },
       "review": "reviewed",
-      "default": false
+      "default": false,
+      "benchmarks": [
+        {
+          "test": "mmmlu",
+          "version": null,
+          "name": "MMMLU",
+          "score": "83.4",
+          "value": 83.4,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/google/gemma-4-12B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        },
+        {
+          "test": "livecodebench",
+          "version": "v6",
+          "name": "LiveCodeBench v6",
+          "score": "72.0",
+          "value": 72.0,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/google/gemma-4-12B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        },
+        {
+          "test": "gpqa",
+          "version": "diamond",
+          "name": "GPQA Diamond",
+          "score": "78.8",
+          "value": 78.8,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/google/gemma-4-12B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        },
+        {
+          "test": "aime",
+          "version": "2026",
+          "name": "AIME 2026",
+          "score": "77.5",
+          "value": 77.5,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "No tools",
+          "source_url": "https://huggingface.co/google/gemma-4-12B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        },
+        {
+          "test": "big-bench-extra-hard",
+          "version": null,
+          "name": "BIG-Bench Extra Hard",
+          "score": "53.0",
+          "value": 53.0,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/google/gemma-4-12B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores."
+        },
+        {
+          "test": "covost",
+          "version": null,
+          "name": "CoVoST",
+          "score": "38.5",
+          "value": 38.5,
+          "unit": "points",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/google/gemma-4-12B-it#benchmark-results",
+          "read_on": "2026-12-01",
+          "note": "The card doesn't say whether thinking was on for these scores. Excluding Chinese (the card's footnote)."
+        }
+      ],
+      "tags": [
+        {
+          "id": "coding",
+          "source_url": "https://huggingface.co/google/gemma-4-12B-it",
+          "quote": "Coding – Code generation, completion, and correction.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "tool-calling",
+          "source_url": "https://huggingface.co/google/gemma-4-12B-it",
+          "quote": "Function Calling – Native support for structured tool use, enabling agentic workflows.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "multilingual",
+          "source_url": "https://huggingface.co/google/gemma-4-12B-it",
+          "quote": "Multilingual – Out-of-the-box support for 35+ languages, pre-trained on 140+ languages.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "vision",
+          "source_url": "https://huggingface.co/google/gemma-4-12B-it",
+          "quote": "Gemma 4 models are multimodal, handling text and image input ... and generating text output",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "long-context",
+          "source_url": "https://huggingface.co/google/gemma-4-12B-it",
+          "quote": "Context Length: 256K tokens",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "commercial-use",
+          "source_url": "https://huggingface.co/google/gemma-4-12B-it",
+          "quote": "License: Apache 2.0",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "thinking-mode",
+          "source_url": "https://huggingface.co/google/gemma-4-12B-it",
+          "quote": "Thinking – Built-in reasoning mode that lets the model think step-by-step before answering.",
+          "read_on": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "microsoft/Phi-4-mini-instruct",
@@ -1145,7 +2325,113 @@
         }
       },
       "review": "reviewed",
-      "default": false
+      "default": false,
+      "benchmarks": [
+        {
+          "test": "arena-hard",
+          "version": null,
+          "name": "Arena Hard",
+          "score": "32.8",
+          "value": 32.8,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/microsoft/Phi-4-mini-instruct#model-quality",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "arc-challenge",
+          "version": null,
+          "name": "ARC Challenge",
+          "score": "83.7",
+          "value": 83.7,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "10-shot",
+          "source_url": "https://huggingface.co/microsoft/Phi-4-mini-instruct#model-quality",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "big-bench-hard",
+          "version": null,
+          "name": "BIG-Bench Hard",
+          "score": "70.4",
+          "value": 70.4,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "0-shot, CoT",
+          "source_url": "https://huggingface.co/microsoft/Phi-4-mini-instruct#model-quality",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "boolq",
+          "version": null,
+          "name": "BoolQ",
+          "score": "81.2",
+          "value": 81.2,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "2-shot",
+          "source_url": "https://huggingface.co/microsoft/Phi-4-mini-instruct#model-quality",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "gpqa",
+          "version": null,
+          "name": "GPQA",
+          "score": "25.2",
+          "value": 25.2,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "0-shot, CoT",
+          "source_url": "https://huggingface.co/microsoft/Phi-4-mini-instruct#model-quality",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "gsm8k",
+          "version": null,
+          "name": "GSM8K",
+          "score": "88.6",
+          "value": 88.6,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "8-shot, CoT",
+          "source_url": "https://huggingface.co/microsoft/Phi-4-mini-instruct#model-quality",
+          "read_on": "2026-12-01"
+        }
+      ],
+      "tags": [
+        {
+          "id": "maths",
+          "source_url": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+          "quote": "Strong reasoning (especially math and logic)",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "tool-calling",
+          "source_url": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+          "quote": "This format is used when the user wants the model to provide function calls based on the given tools.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "multilingual",
+          "source_url": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+          "quote": "Supported languages: Arabic, Chinese, Czech, Danish, Dutch, English, Finnish, French, German, Hebrew, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese, Russian, Spanish, Swedish, Th",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "long-context",
+          "source_url": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+          "quote": "Context length: 128K tokens",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "commercial-use",
+          "source_url": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+          "quote": "The model is licensed under the MIT license.",
+          "read_on": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "microsoft/Aion-1.0-Instruct-2.3B",
@@ -1223,7 +2509,101 @@
         "repair": null
       },
       "review": "reviewed",
-      "default": false
+      "default": false,
+      "benchmarks": [
+        {
+          "test": "mmmlu",
+          "version": null,
+          "name": "MMMLU",
+          "score": "45.51",
+          "value": 45.51,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B#evaluation",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "mmlu-pro",
+          "version": null,
+          "name": "MMLU-Pro",
+          "score": "33.35",
+          "value": 33.35,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B#evaluation",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "gpqa",
+          "version": null,
+          "name": "GPQA",
+          "score": "28.18",
+          "value": 28.18,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B#evaluation",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "ifeval",
+          "version": null,
+          "name": "IFEval",
+          "score": "83.90",
+          "value": 83.9,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Mean of prompt-level strict and instruction-level strict",
+          "source_url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B#evaluation",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "ifbench",
+          "version": null,
+          "name": "IFBench",
+          "score": "32.00",
+          "value": 32.0,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Prompt-level loose",
+          "source_url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B#evaluation",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "gsm8k",
+          "version": null,
+          "name": "GSM8K",
+          "score": "74.91",
+          "value": 74.91,
+          "unit": "percent",
+          "higher_is_better": true,
+          "settings": "Loose matching",
+          "source_url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B#evaluation",
+          "read_on": "2026-12-01"
+        }
+      ],
+      "tags": [
+        {
+          "id": "tool-calling",
+          "source_url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
+          "quote": "Pass tools via apply_chat_template(..., tools=tools). The tool schemas are injected into the system prompt",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "multilingual",
+          "source_url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
+          "quote": "Languages: English, German, Spanish, Portuguese, Italian, French, Chinese, Japanese",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "commercial-use",
+          "source_url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
+          "quote": "This model is released under the MIT License.",
+          "read_on": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "mistralai/Ministral-3-3B-Instruct-2512",
@@ -1295,7 +2675,65 @@
         "repair": null
       },
       "review": "reviewed",
-      "default": false
+      "default": false,
+      "benchmarks": [
+        {
+          "test": "arena-hard",
+          "version": null,
+          "name": "Arena Hard",
+          "score": "0.305",
+          "value": 0.305,
+          "unit": "fraction",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512#benchmark-results",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "math",
+          "version": null,
+          "name": "MATH",
+          "score": "0.830",
+          "value": 0.83,
+          "unit": "fraction",
+          "higher_is_better": true,
+          "settings": "Maj@1 (as named on the card)",
+          "source_url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512#benchmark-results",
+          "read_on": "2026-12-01"
+        }
+      ],
+      "tags": [
+        {
+          "id": "tool-calling",
+          "source_url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512",
+          "quote": "**Agentic**: Offers best-in-class agentic capabilities with native function calling and JSON outputting.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "multilingual",
+          "source_url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512",
+          "quote": "**Multilingual**: Supports dozens of languages, including English, French, Spanish, German, Italian, Portuguese, Dutch, Chinese, Japanese, Korean, Arabic.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "vision",
+          "source_url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512",
+          "quote": "**Vision**: Enables the model to analyze images and provide insights based on visual content, in addition to text.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "long-context",
+          "source_url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512",
+          "quote": "**Large Context Window**: Supports a 256k context window.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "commercial-use",
+          "source_url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512",
+          "quote": "**Apache 2.0 License**: Open-source license allowing usage and modification for both commercial and non-commercial purposes.",
+          "read_on": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "mistralai/Ministral-3-8B-Instruct-2512",
@@ -1367,7 +2805,65 @@
         "repair": null
       },
       "review": "reviewed",
-      "default": false
+      "default": false,
+      "benchmarks": [
+        {
+          "test": "arena-hard",
+          "version": null,
+          "name": "Arena Hard",
+          "score": "0.509",
+          "value": 0.509,
+          "unit": "fraction",
+          "higher_is_better": true,
+          "settings": "Not stated on the card",
+          "source_url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512#benchmark-results",
+          "read_on": "2026-12-01"
+        },
+        {
+          "test": "math",
+          "version": null,
+          "name": "MATH",
+          "score": "0.876",
+          "value": 0.876,
+          "unit": "fraction",
+          "higher_is_better": true,
+          "settings": "Maj@1 (as named on the card)",
+          "source_url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512#benchmark-results",
+          "read_on": "2026-12-01"
+        }
+      ],
+      "tags": [
+        {
+          "id": "tool-calling",
+          "source_url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+          "quote": "**Agentic**: Offers best-in-class agentic capabilities with native function calling and JSON outputting.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "multilingual",
+          "source_url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+          "quote": "**Multilingual**: Supports dozens of languages, including English, French, Spanish, German, Italian, Portuguese, Dutch, Chinese, Japanese, Korean, Arabic.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "vision",
+          "source_url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+          "quote": "**Vision**: Enables the model to analyze images and provide insights based on visual content, in addition to text.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "long-context",
+          "source_url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+          "quote": "**Large Context Window**: Supports a 256k context window.",
+          "read_on": "2026-12-01"
+        },
+        {
+          "id": "commercial-use",
+          "source_url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+          "quote": "**Apache 2.0 License**: Open-source license allowing usage and modification for both commercial and non-commercial purposes.",
+          "read_on": "2026-12-01"
+        }
+      ]
     }
   ]
 }
