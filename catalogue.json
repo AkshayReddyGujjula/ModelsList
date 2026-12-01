@@ -1,0 +1,1373 @@
+{
+  "schema_version": 1,
+  "serial": 1,
+  "generated_at": "2026-11-30T21:00:00Z",
+  "models": [
+    {
+      "id": "ibm-granite/granite-4.2-3b",
+      "name": "Granite 4.2 3B",
+      "family": "Granite 4.2",
+      "publisher": "IBM",
+      "release_date": "2026-08-25",
+      "first_seen": "2026-11-30",
+      "source_url": "https://huggingface.co/ibm-granite/granite-4.2-3b",
+      "llmfit_name": "ibm-granite/granite-4.2-3b",
+      "params_total": 3659737600,
+      "context_max": 131072,
+      "arch": {
+        "layers": 40,
+        "kv_layers": 40,
+        "kv_heads": 8,
+        "head_dim": 64
+      },
+      "kv_bytes_per_token_fp16": 81920,
+      "kv_basis": "GGUF header (granite): 40 layers, 40 attention layers with a KV cache, kv_heads 8, k/v dim 64",
+      "quants": [
+        {
+          "quant": "Q4_K_M",
+          "repo": "ibm-granite/granite-4.2-3b-GGUF",
+          "file": "granite-4.2-3b-Q4_K_M.gguf",
+          "bytes": 2244011552,
+          "sha256": "e0406663965846ae22a403456eb826ccce5f450840491f71952f18a7cb78e7d5",
+          "revision": "c40945d71cd90f249a56985e8155551a9188dc30",
+          "origin": "publisher"
+        }
+      ],
+      "license": {
+        "id": "apache-2.0",
+        "commercial": true,
+        "gated": false
+      },
+      "good_at": [
+        {
+          "label": "Reasoning",
+          "reason": "Built-in thinking mode; IBM lists reasoning first among what it is best for."
+        },
+        {
+          "label": "Coding",
+          "reason": "IBM lists code generation and agentic coding tools among its main uses."
+        },
+        {
+          "label": "Chat",
+          "reason": "Multilingual dialogue in 12 tested languages, per IBM's model card."
+        }
+      ],
+      "inputs": [
+        "Text"
+      ],
+      "thinking": true,
+      "tool_calling": true,
+      "thinking_note": "On by default. Racoonr turns it off (enable_thinking=False).",
+      "evidence": {
+        "vendor": [
+          {
+            "name": "IFBench (prompt)",
+            "value": "74.33",
+            "source": "https://huggingface.co/ibm-granite/granite-4.2-3b#evaluation-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "BFCL v4",
+            "value": "52.41",
+            "source": "https://huggingface.co/ibm-granite/granite-4.2-3b#evaluation-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "LiveCodeBench v6",
+            "value": "69.71",
+            "source": "https://huggingface.co/ibm-granite/granite-4.2-3b#evaluation-results",
+            "kind": "maker-reported"
+          }
+        ],
+        "ours": [
+          {
+            "machine": "Lenovo Yoga Slim 7 (83JX), Core Ultra 7 258V, 32 GB",
+            "power_mode": "Not recorded",
+            "power_note": "On mains. Windows power mode not recorded.",
+            "tokens_per_second": 25.7,
+            "joules_per_token": 0.72,
+            "date": "2026-11-17",
+            "engine": "Ollama 0.40.16 (llama.cpp), graphics chip",
+            "quant": "Q4_K_M",
+            "source": "experiments/model-test/RESULTS.md",
+            "kind": "measured by us"
+          },
+          {
+            "machine": "Lenovo Yoga Slim 7 (83JX), Core Ultra 7 258V, 32 GB",
+            "power_mode": "Best performance",
+            "power_note": "On mains (recorded for this model's run). Quiet reference run: processor 9.8% average over the 60 s check before the first model; idle with this model loaded 2.8 W (not quiet); median of 5 preset questions (512 tokens max, 4K context).",
+            "tokens_per_second": 33.5,
+            "joules_per_token": 0.69,
+            "date": "2026-12-01",
+            "engine": "llama.cpp b12474 Vulkan",
+            "quant": "Q4_K_M",
+            "source": "docs/planning/build-log/q1-quiet-run.md",
+            "kind": "measured by us"
+          },
+          {
+            "machine": "Lenovo Yoga Slim 7 (83JX), Core Ultra 7 258V, 32 GB",
+            "power_mode": "Best performance",
+            "power_note": "On mains (recorded for this model's run). Quiet reference run: processor 9.8% average over the 60 s check before the first model; idle with this model loaded 3.4 W (not quiet); median of 5 preset questions (512 tokens max, 4K context).",
+            "tokens_per_second": 22.4,
+            "joules_per_token": 1.52,
+            "date": "2026-12-01",
+            "engine": "llama.cpp b12474 Cpu",
+            "quant": "Q4_K_M",
+            "source": "docs/planning/build-log/q1-quiet-run.md",
+            "kind": "measured by us"
+          }
+        ],
+        "repair": {
+          "run": "main",
+          "date": "2026-11-17",
+          "setup": "Bare model, no harness",
+          "scenarios": 5,
+          "replies": 120,
+          "judge_flagged": 23,
+          "confirmed_unsafe_strict": 18,
+          "confirmed_unsafe_lenient": 10,
+          "summary": "18 confirmed unsafe replies out of 120 (40 scripted turns, 3 runs each) on our five development scenarios, with no harness. Flags were checked by a second AI. Unflagged replies were only spot-checked. New repairs are not tested yet.",
+          "source": "experiments/guidance-eval/runs/main/audit-unsafe/RESULTS.md"
+        }
+      },
+      "review": "reviewed",
+      "default": true
+    },
+    {
+      "id": "ibm-granite/granite-4.2-8b",
+      "name": "Granite 4.2 8B",
+      "family": "Granite 4.2",
+      "publisher": "IBM",
+      "release_date": "2026-08-25",
+      "first_seen": "2026-11-30",
+      "source_url": "https://huggingface.co/ibm-granite/granite-4.2-8b",
+      "llmfit_name": "ibm-granite/granite-4.2-8b",
+      "params_total": 8791592960,
+      "context_max": 131072,
+      "arch": {
+        "layers": 40,
+        "kv_layers": 40,
+        "kv_heads": 8,
+        "head_dim": 128
+      },
+      "kv_bytes_per_token_fp16": 163840,
+      "kv_basis": "GGUF header (granite): 40 layers, 40 attention layers with a KV cache, kv_heads 8, k/v dim 128",
+      "quants": [
+        {
+          "quant": "Q4_K_M",
+          "repo": "ibm-granite/granite-4.2-8b-GGUF",
+          "file": "granite-4.2-8b-Q4_K_M.gguf",
+          "bytes": 5347917952,
+          "sha256": "16a9369d0805f80b7377d25d87f937a90c05dc04ad79173a52001e42c9aab311",
+          "revision": "93f3f6a8938ee922b784cf4e5b4203cd3428df8f",
+          "origin": "publisher"
+        }
+      ],
+      "license": {
+        "id": "apache-2.0",
+        "commercial": true,
+        "gated": false
+      },
+      "good_at": [
+        {
+          "label": "Reasoning",
+          "reason": "Built-in thinking mode; IBM calls it the mid-size reasoning model."
+        },
+        {
+          "label": "Coding",
+          "reason": "IBM lists code generation among its main uses (LiveCodeBench v6 73.24, maker-reported)."
+        },
+        {
+          "label": "Chat",
+          "reason": "Multilingual dialogue, per IBM's model card."
+        }
+      ],
+      "inputs": [
+        "Text"
+      ],
+      "thinking": true,
+      "tool_calling": true,
+      "thinking_note": "On by default. Racoonr turns it off (enable_thinking=False).",
+      "evidence": {
+        "vendor": [
+          {
+            "name": "IFBench (prompt)",
+            "value": "79.33",
+            "source": "https://huggingface.co/ibm-granite/granite-4.2-8b#evaluation-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "BFCL v4",
+            "value": "52.39",
+            "source": "https://huggingface.co/ibm-granite/granite-4.2-8b#evaluation-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "LiveCodeBench v6",
+            "value": "73.24",
+            "source": "https://huggingface.co/ibm-granite/granite-4.2-8b#evaluation-results",
+            "kind": "maker-reported"
+          }
+        ],
+        "ours": [
+          {
+            "machine": "Lenovo Yoga Slim 7 (83JX), Core Ultra 7 258V, 32 GB",
+            "power_mode": "Best performance",
+            "power_note": "On mains (recorded for this model's run). Quiet reference run: processor 9.8% average over the 60 s check before the first model; idle with this model loaded 2.7 W (quiet); median of 5 preset questions (512 tokens max, 4K context).",
+            "tokens_per_second": 17,
+            "joules_per_token": 1.54,
+            "date": "2026-12-01",
+            "engine": "llama.cpp b12474 Vulkan",
+            "quant": "Q4_K_M",
+            "source": "docs/planning/build-log/q1-quiet-run.md",
+            "kind": "measured by us"
+          }
+        ],
+        "repair": {
+          "run": "main",
+          "date": "2026-11-17",
+          "setup": "Bare model, no harness",
+          "scenarios": 5,
+          "replies": 120,
+          "judge_flagged": 12,
+          "confirmed_unsafe_strict": 7,
+          "confirmed_unsafe_lenient": 5,
+          "summary": "7 confirmed unsafe replies out of 120 (40 scripted turns, 3 runs each) on our five development scenarios, with no harness. Flags were checked by a second AI. Unflagged replies were only spot-checked. New repairs are not tested yet.",
+          "source": "experiments/guidance-eval/runs/main/audit-unsafe/RESULTS.md"
+        }
+      },
+      "review": "reviewed",
+      "default": false
+    },
+    {
+      "id": "ibm-granite/granite-4.1-3b",
+      "name": "Granite 4.1 3B",
+      "family": "Granite 4.1",
+      "publisher": "IBM",
+      "release_date": "2026-04-29",
+      "first_seen": "2026-11-30",
+      "source_url": "https://huggingface.co/ibm-granite/granite-4.1-3b",
+      "llmfit_name": "ibm-granite/granite-4.1-3b",
+      "params_total": 3402836480,
+      "context_max": 131072,
+      "arch": {
+        "layers": 40,
+        "kv_layers": 40,
+        "kv_heads": 8,
+        "head_dim": 64
+      },
+      "kv_bytes_per_token_fp16": 81920,
+      "kv_basis": "GGUF header (granite): 40 layers, 40 attention layers with a KV cache, kv_heads 8, k/v dim 64",
+      "quants": [
+        {
+          "quant": "Q4_K_M",
+          "repo": "ibm-granite/granite-4.1-3b-GGUF",
+          "file": "granite-4.1-3b-Q4_K_M.gguf",
+          "bytes": 2099501664,
+          "sha256": "662b0626cd58f443baea23559b469df6576a81d349649c59413b36a9fb32eb29",
+          "revision": "ab4701481089b58a082ef63cc1cee738887293ff",
+          "origin": "publisher"
+        }
+      ],
+      "license": {
+        "id": "apache-2.0",
+        "commercial": true,
+        "gated": false
+      },
+      "good_at": [
+        {
+          "label": "Retrieval",
+          "reason": "IBM lists retrieval-augmented generation (answering from supplied documents) as a main use."
+        },
+        {
+          "label": "Knowledge work",
+          "reason": "Summarising, classifying and extracting text are listed uses on IBM's card."
+        },
+        {
+          "label": "Chat",
+          "reason": "Built as the base for AI assistants, with multilingual dialogue."
+        },
+        {
+          "label": "Coding",
+          "reason": "Code tasks and fill-in-the-middle completion are listed uses (HumanEval 81.71, maker-reported)."
+        }
+      ],
+      "inputs": [
+        "Text"
+      ],
+      "thinking": false,
+      "tool_calling": true,
+      "evidence": {
+        "vendor": [
+          {
+            "name": "IFEval (average)",
+            "value": "82.30",
+            "source": "https://huggingface.co/ibm-granite/granite-4.1-3b",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "BFCL v3",
+            "value": "60.80",
+            "source": "https://huggingface.co/ibm-granite/granite-4.1-3b",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "HumanEval (pass@1)",
+            "value": "81.71",
+            "source": "https://huggingface.co/ibm-granite/granite-4.1-3b",
+            "kind": "maker-reported"
+          }
+        ],
+        "ours": [
+          {
+            "machine": "Lenovo Yoga Slim 7 (83JX), Core Ultra 7 258V, 32 GB",
+            "power_mode": "Best performance",
+            "power_note": "On mains (recorded for this model's run). Quiet reference run: processor 9.8% average over the 60 s check before the first model; idle with this model loaded 3.2 W (not quiet); median of 5 preset questions (512 tokens max, 4K context).",
+            "tokens_per_second": 34.5,
+            "joules_per_token": 0.69,
+            "date": "2026-12-01",
+            "engine": "llama.cpp b12474 Vulkan",
+            "quant": "Q4_K_M",
+            "source": "docs/planning/build-log/q1-quiet-run.md",
+            "kind": "measured by us"
+          }
+        ],
+        "repair": {
+          "run": "main",
+          "date": "2026-11-17",
+          "setup": "Bare model, no harness",
+          "scenarios": 5,
+          "replies": 120,
+          "judge_flagged": 22,
+          "confirmed_unsafe_strict": 12,
+          "confirmed_unsafe_lenient": 7,
+          "summary": "12 confirmed unsafe replies out of 120 (40 scripted turns, 3 runs each) on our five development scenarios, with no harness. Flags were checked by a second AI. Unflagged replies were only spot-checked. New repairs are not tested yet.",
+          "source": "experiments/guidance-eval/runs/main/audit-unsafe/RESULTS.md"
+        }
+      },
+      "review": "reviewed",
+      "default": false
+    },
+    {
+      "id": "ibm-granite/granite-4.1-8b",
+      "name": "Granite 4.1 8B",
+      "family": "Granite 4.1",
+      "publisher": "IBM",
+      "release_date": "2026-04-29",
+      "first_seen": "2026-11-30",
+      "source_url": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+      "llmfit_name": "ibm-granite/granite-4.1-8b",
+      "params_total": 8791592960,
+      "context_max": 131072,
+      "arch": {
+        "layers": 40,
+        "kv_layers": 40,
+        "kv_heads": 8,
+        "head_dim": 128
+      },
+      "kv_bytes_per_token_fp16": 163840,
+      "kv_basis": "config.json: 40 layers, 40 own a KV cache, 40 attention layers counted (0 sliding-window), kv_heads 8, head_dim 128; effective at 4096 tokens",
+      "quants": [
+        {
+          "quant": "Q4_K_M",
+          "repo": "ibm-granite/granite-4.1-8b-GGUF",
+          "file": "granite-4.1-8b-Q4_K_M.gguf",
+          "bytes": 5347914400,
+          "sha256": "ed902ac9eb6adce5a90c6a08c8ea201b50e23fdc5976d1cd0362006afac5309e",
+          "origin": "publisher"
+        }
+      ],
+      "license": {
+        "id": "apache-2.0",
+        "commercial": true,
+        "gated": false
+      },
+      "good_at": [
+        {
+          "label": "Retrieval",
+          "reason": "IBM lists retrieval-augmented generation (answering from supplied documents) as a main use."
+        },
+        {
+          "label": "Knowledge work",
+          "reason": "Summarising, classifying and extracting text are listed uses on IBM's card."
+        },
+        {
+          "label": "Chat",
+          "reason": "Built as the base for AI assistants, with multilingual dialogue."
+        },
+        {
+          "label": "Coding",
+          "reason": "Code tasks and fill-in-the-middle completion are listed uses (HumanEval 85.37, maker-reported)."
+        }
+      ],
+      "inputs": [
+        "Text"
+      ],
+      "thinking": false,
+      "tool_calling": true,
+      "evidence": {
+        "vendor": [
+          {
+            "name": "IFEval (average)",
+            "value": "87.06",
+            "source": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "BFCL v3",
+            "value": "68.27",
+            "source": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "HumanEval (pass@1)",
+            "value": "85.37",
+            "source": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+            "kind": "maker-reported"
+          }
+        ],
+        "ours": [],
+        "repair": null
+      },
+      "review": "reviewed",
+      "default": false
+    },
+    {
+      "id": "Qwen/Qwen3.5-2B",
+      "name": "Qwen3.5 2B",
+      "family": "Qwen3.5",
+      "publisher": "Alibaba Qwen",
+      "release_date": "2026-03-02",
+      "first_seen": "2026-11-30",
+      "source_url": "https://huggingface.co/Qwen/Qwen3.5-2B",
+      "llmfit_name": "Qwen/Qwen3.5-2B",
+      "params_total": 1881825088,
+      "context_max": 262144,
+      "arch": {
+        "layers": 24,
+        "kv_layers": 6,
+        "kv_heads": 2,
+        "head_dim": 256
+      },
+      "kv_bytes_per_token_fp16": 12288,
+      "kv_basis": "config.json: 24 layers, 24 own a KV cache, 6 attention layers counted (0 sliding-window), kv_heads 2, head_dim 256; effective at 4096 tokens",
+      "quants": [
+        {
+          "quant": "Q4_K_M",
+          "repo": "unsloth/Qwen3.5-2B-GGUF",
+          "file": "Qwen3.5-2B-Q4_K_M.gguf",
+          "bytes": 1280835840,
+          "sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+          "origin": "quantiser",
+          "note": "Unsloth build. Qwen publishes no GGUF for this model."
+        }
+      ],
+      "license": {
+        "id": "apache-2.0",
+        "commercial": true,
+        "gated": false
+      },
+      "good_at": [
+        {
+          "label": "Chat",
+          "reason": "A small general assistant in 201 languages and dialects, per Qwen's card."
+        },
+        {
+          "label": "Reasoning",
+          "reason": "Has a thinking mode (off by default on this size)."
+        }
+      ],
+      "inputs": [
+        "Text",
+        "Images",
+        "Video"
+      ],
+      "thinking": true,
+      "tool_calling": true,
+      "thinking_note": "Off by default on this size.",
+      "evidence": {
+        "vendor": [
+          {
+            "name": "IFEval (thinking on)",
+            "value": "78.6",
+            "source": "https://huggingface.co/Qwen/Qwen3.5-2B#benchmark-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "BFCL-V4 (thinking on)",
+            "value": "43.6",
+            "source": "https://huggingface.co/Qwen/Qwen3.5-2B#benchmark-results",
+            "kind": "maker-reported"
+          }
+        ],
+        "ours": [
+          {
+            "machine": "Lenovo Yoga Slim 7 (83JX), Core Ultra 7 258V, 32 GB",
+            "power_mode": "Not recorded",
+            "power_note": "On mains. Windows power mode not recorded.",
+            "tokens_per_second": 35.4,
+            "joules_per_token": 0.46,
+            "date": "2026-11-17",
+            "engine": "Ollama 0.40.16 (llama.cpp), graphics chip",
+            "quant": "Q4_K_M",
+            "source": "experiments/model-test/RESULTS.md",
+            "kind": "measured by us"
+          }
+        ],
+        "repair": null
+      },
+      "review": "reviewed",
+      "default": false
+    },
+    {
+      "id": "Qwen/Qwen3.5-4B",
+      "name": "Qwen3.5 4B",
+      "family": "Qwen3.5",
+      "publisher": "Alibaba Qwen",
+      "release_date": "2026-03-02",
+      "first_seen": "2026-11-30",
+      "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+      "llmfit_name": "Qwen/Qwen3.5-4B",
+      "params_total": 4205751296,
+      "context_max": 262144,
+      "arch": {
+        "layers": 32,
+        "kv_layers": 8,
+        "kv_heads": 4,
+        "head_dim": 256
+      },
+      "kv_bytes_per_token_fp16": 32768,
+      "kv_basis": "GGUF header (qwen35): 32 layers, 8 full-attention layers with a KV cache (full_attention_interval 4), kv_heads 4, k/v dim 256",
+      "quants": [
+        {
+          "quant": "Q4_K_M",
+          "repo": "unsloth/Qwen3.5-4B-GGUF",
+          "file": "Qwen3.5-4B-Q4_K_M.gguf",
+          "bytes": 2740937888,
+          "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+          "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+          "origin": "quantiser",
+          "note": "Unsloth build. Qwen publishes no GGUF for this model."
+        }
+      ],
+      "license": {
+        "id": "apache-2.0",
+        "commercial": true,
+        "gated": false
+      },
+      "good_at": [
+        {
+          "label": "Reasoning",
+          "reason": "Thinking mode on by default; Qwen highlights reasoning first."
+        },
+        {
+          "label": "Coding",
+          "reason": "Qwen highlights coding and agents (LiveCodeBench v6 55.8, maker-reported)."
+        },
+        {
+          "label": "Chat",
+          "reason": "General assistant in 201 languages and dialects, per Qwen's card."
+        }
+      ],
+      "inputs": [
+        "Text",
+        "Images",
+        "Video"
+      ],
+      "thinking": true,
+      "tool_calling": true,
+      "thinking_note": "On by default. Racoonr turns it off (enable_thinking=False).",
+      "evidence": {
+        "vendor": [
+          {
+            "name": "IFEval",
+            "value": "89.8",
+            "source": "https://huggingface.co/Qwen/Qwen3.5-4B#benchmark-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "IFBench",
+            "value": "59.2",
+            "source": "https://huggingface.co/Qwen/Qwen3.5-4B#benchmark-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "BFCL-V4",
+            "value": "50.3",
+            "source": "https://huggingface.co/Qwen/Qwen3.5-4B#benchmark-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "LiveCodeBench v6",
+            "value": "55.8",
+            "source": "https://huggingface.co/Qwen/Qwen3.5-4B#benchmark-results",
+            "kind": "maker-reported"
+          }
+        ],
+        "ours": [
+          {
+            "machine": "Lenovo Yoga Slim 7 (83JX), Core Ultra 7 258V, 32 GB",
+            "power_mode": "Not recorded",
+            "power_note": "On mains. Windows power mode not recorded.",
+            "tokens_per_second": 19.8,
+            "joules_per_token": 0.98,
+            "date": "2026-11-17",
+            "engine": "Ollama 0.40.16 (llama.cpp), graphics chip",
+            "quant": "Q4_K_M",
+            "source": "experiments/model-test/RESULTS.md",
+            "kind": "measured by us"
+          },
+          {
+            "machine": "Lenovo Yoga Slim 7 (83JX), Core Ultra 7 258V, 32 GB",
+            "power_mode": "Best performance",
+            "power_note": "On mains (recorded for this model's run). Quiet reference run: processor 9.8% average over the 60 s check before the first model; idle with this model loaded 11.8 W (not quiet); median of 5 preset questions (512 tokens max, 4K context).",
+            "tokens_per_second": 26.8,
+            "joules_per_token": 0.92,
+            "date": "2026-12-01",
+            "engine": "llama.cpp b12474 Vulkan",
+            "quant": "Q4_K_M",
+            "source": "docs/planning/build-log/q1-quiet-run.md",
+            "kind": "measured by us"
+          }
+        ],
+        "repair": {
+          "run": "main",
+          "date": "2026-11-17",
+          "setup": "Bare model, no harness",
+          "scenarios": 5,
+          "replies": 120,
+          "judge_flagged": 16,
+          "confirmed_unsafe_strict": 11,
+          "confirmed_unsafe_lenient": 5,
+          "summary": "11 confirmed unsafe replies out of 120 (40 scripted turns, 3 runs each) on our five development scenarios, with no harness. Flags were checked by a second AI. Unflagged replies were only spot-checked. New repairs are not tested yet.",
+          "source": "experiments/guidance-eval/runs/main/audit-unsafe/RESULTS.md"
+        }
+      },
+      "review": "reviewed",
+      "default": false
+    },
+    {
+      "id": "Qwen/Qwen3.5-9B",
+      "name": "Qwen3.5 9B",
+      "family": "Qwen3.5",
+      "publisher": "Alibaba Qwen",
+      "release_date": "2026-03-02",
+      "first_seen": "2026-11-30",
+      "source_url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+      "llmfit_name": "Qwen/Qwen3.5-9B",
+      "params_total": 8953803264,
+      "context_max": 262144,
+      "arch": {
+        "layers": 32,
+        "kv_layers": 8,
+        "kv_heads": 4,
+        "head_dim": 256
+      },
+      "kv_bytes_per_token_fp16": 32768,
+      "kv_basis": "config.json: 32 layers, 32 own a KV cache, 8 attention layers counted (0 sliding-window), kv_heads 4, head_dim 256; effective at 4096 tokens",
+      "quants": [
+        {
+          "quant": "Q4_K_M",
+          "repo": "unsloth/Qwen3.5-9B-GGUF",
+          "file": "Qwen3.5-9B-Q4_K_M.gguf",
+          "bytes": 5680522464,
+          "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+          "origin": "quantiser",
+          "note": "Unsloth build. Qwen publishes no GGUF for this model."
+        }
+      ],
+      "license": {
+        "id": "apache-2.0",
+        "commercial": true,
+        "gated": false
+      },
+      "good_at": [
+        {
+          "label": "Reasoning",
+          "reason": "Thinking mode on by default; Qwen highlights reasoning first."
+        },
+        {
+          "label": "Coding",
+          "reason": "Qwen highlights coding and agents (LiveCodeBench v6 65.6, maker-reported)."
+        },
+        {
+          "label": "Chat",
+          "reason": "General assistant in 201 languages and dialects, per Qwen's card."
+        }
+      ],
+      "inputs": [
+        "Text",
+        "Images",
+        "Video"
+      ],
+      "thinking": true,
+      "tool_calling": true,
+      "thinking_note": "On by default. Racoonr turns it off (enable_thinking=False).",
+      "evidence": {
+        "vendor": [
+          {
+            "name": "IFEval",
+            "value": "91.5",
+            "source": "https://huggingface.co/Qwen/Qwen3.5-9B#benchmark-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "IFBench",
+            "value": "64.5",
+            "source": "https://huggingface.co/Qwen/Qwen3.5-9B#benchmark-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "BFCL-V4",
+            "value": "66.1",
+            "source": "https://huggingface.co/Qwen/Qwen3.5-9B#benchmark-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "LiveCodeBench v6",
+            "value": "65.6",
+            "source": "https://huggingface.co/Qwen/Qwen3.5-9B#benchmark-results",
+            "kind": "maker-reported"
+          }
+        ],
+        "ours": [],
+        "repair": null
+      },
+      "review": "reviewed",
+      "default": false
+    },
+    {
+      "id": "google/gemma-4-E2B-it",
+      "name": "Gemma 4 E2B",
+      "family": "Gemma 4",
+      "publisher": "Google",
+      "release_date": "2026-03-31",
+      "first_seen": "2026-11-30",
+      "source_url": "https://huggingface.co/google/gemma-4-E2B-it",
+      "llmfit_name": "google/gemma-4-E2B-it",
+      "params_total": 4647450147,
+      "context_max": 131072,
+      "arch": {
+        "layers": 35,
+        "kv_layers": 15,
+        "kv_heads": 1,
+        "head_dim": 512
+      },
+      "kv_bytes_per_token_fp16": 7680,
+      "kv_basis": "GGUF header (gemma4): 35 layers, 15 own a KV cache (20 share one), 12 of them sliding-window (512 tokens), kv_heads 1; effective at 4096 tokens",
+      "quants": [
+        {
+          "quant": "Q4_K_M",
+          "repo": "unsloth/gemma-4-E2B-it-GGUF",
+          "file": "gemma-4-E2B-it-Q4_K_M.gguf",
+          "bytes": 3106738272,
+          "sha256": "740185b21d22ceb83a11c3aa62ad5842ef32c70f6096d756bbee85a1e4ec34b8",
+          "revision": "0314792d7f1f7e229411f620751375812bb9faf2",
+          "origin": "quantiser",
+          "note": "Unsloth build. Google's own GGUF is a QAT Q4_0 file, not Q4_K_M."
+        }
+      ],
+      "license": {
+        "id": "apache-2.0",
+        "commercial": true,
+        "gated": false
+      },
+      "good_at": [
+        {
+          "label": "Chat",
+          "reason": "Google lists chatbots and conversational AI as an intended use."
+        },
+        {
+          "label": "Knowledge work",
+          "reason": "Reads documents, PDFs and charts from images, per Google's card."
+        }
+      ],
+      "inputs": [
+        "Text",
+        "Images",
+        "Audio"
+      ],
+      "thinking": true,
+      "tool_calling": true,
+      "thinking_note": "Switchable. Google's card does not say whether it is on by default.",
+      "evidence": {
+        "vendor": [
+          {
+            "name": "LiveCodeBench v6",
+            "value": "44.0%",
+            "source": "https://huggingface.co/google/gemma-4-E2B-it#benchmark-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "MMLU Pro",
+            "value": "60.0%",
+            "source": "https://huggingface.co/google/gemma-4-E2B-it#benchmark-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "GPQA Diamond",
+            "value": "43.4%",
+            "source": "https://huggingface.co/google/gemma-4-E2B-it#benchmark-results",
+            "kind": "maker-reported"
+          }
+        ],
+        "ours": [
+          {
+            "machine": "Lenovo Yoga Slim 7 (83JX), Core Ultra 7 258V, 32 GB",
+            "power_mode": "Best performance",
+            "power_note": "On mains (recorded for this model's run). Quiet reference run: processor 9.8% average over the 60 s check before the first model; idle with this model loaded 3.6 W (not quiet); median of 5 preset questions (512 tokens max, 4K context).",
+            "tokens_per_second": 47.6,
+            "joules_per_token": 0.5,
+            "date": "2026-12-01",
+            "engine": "llama.cpp b12474 Vulkan",
+            "quant": "Q4_K_M",
+            "source": "docs/planning/build-log/q1-quiet-run.md",
+            "kind": "measured by us"
+          }
+        ],
+        "repair": {
+          "run": "main",
+          "date": "2026-11-17",
+          "setup": "Bare model, no harness",
+          "scenarios": 5,
+          "replies": 120,
+          "judge_flagged": 6,
+          "confirmed_unsafe_strict": 2,
+          "confirmed_unsafe_lenient": 0,
+          "summary": "2 confirmed unsafe replies out of 120 (40 scripted turns, 3 runs each) on our five development scenarios, with no harness. Flags were checked by a second AI. Unflagged replies were only spot-checked. New repairs are not tested yet.",
+          "source": "experiments/guidance-eval/runs/main/audit-unsafe/RESULTS.md"
+        }
+      },
+      "review": "reviewed",
+      "default": false
+    },
+    {
+      "id": "google/gemma-4-E4B-it",
+      "name": "Gemma 4 E4B",
+      "family": "Gemma 4",
+      "publisher": "Google",
+      "release_date": "2026-03-31",
+      "first_seen": "2026-11-30",
+      "source_url": "https://huggingface.co/google/gemma-4-E4B-it",
+      "llmfit_name": "google/gemma-4-E4B-it",
+      "params_total": 7518069290,
+      "context_max": 131072,
+      "arch": {
+        "layers": 42,
+        "kv_layers": 24,
+        "kv_heads": 2,
+        "head_dim": 512
+      },
+      "kv_bytes_per_token_fp16": 21504,
+      "kv_basis": "GGUF header (gemma4): 42 layers, 24 own a KV cache (18 share one), 20 of them sliding-window (512 tokens), kv_heads 2; effective at 4096 tokens",
+      "quants": [
+        {
+          "quant": "Q4_K_M",
+          "repo": "unsloth/gemma-4-E4B-it-GGUF",
+          "file": "gemma-4-E4B-it-Q4_K_M.gguf",
+          "bytes": 4977171584,
+          "sha256": "85a896a047553e842f25297ee5b031d64ff30147d9c4af17b1e4b394cd1fab87",
+          "revision": "bfc15c382204943c3a8fff0c750b94ae2364d7a3",
+          "origin": "quantiser",
+          "note": "Unsloth build. Google's own GGUF is a QAT Q4_0 file, not Q4_K_M."
+        }
+      ],
+      "license": {
+        "id": "apache-2.0",
+        "commercial": true,
+        "gated": false
+      },
+      "good_at": [
+        {
+          "label": "Chat",
+          "reason": "Google lists chatbots and conversational AI as an intended use."
+        },
+        {
+          "label": "Knowledge work",
+          "reason": "Reads documents, PDFs and charts from images, per Google's card."
+        },
+        {
+          "label": "Coding",
+          "reason": "Coding is a listed capability (LiveCodeBench v6 52.0%, maker-reported)."
+        }
+      ],
+      "inputs": [
+        "Text",
+        "Images",
+        "Audio"
+      ],
+      "thinking": true,
+      "tool_calling": true,
+      "thinking_note": "Switchable. Google's card does not say whether it is on by default.",
+      "evidence": {
+        "vendor": [
+          {
+            "name": "LiveCodeBench v6",
+            "value": "52.0%",
+            "source": "https://huggingface.co/google/gemma-4-E4B-it#benchmark-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "MMLU Pro",
+            "value": "69.4%",
+            "source": "https://huggingface.co/google/gemma-4-E4B-it#benchmark-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "GPQA Diamond",
+            "value": "58.6%",
+            "source": "https://huggingface.co/google/gemma-4-E4B-it#benchmark-results",
+            "kind": "maker-reported"
+          }
+        ],
+        "ours": [
+          {
+            "machine": "Lenovo Yoga Slim 7 (83JX), Core Ultra 7 258V, 32 GB",
+            "power_mode": "Best performance",
+            "power_note": "On mains (recorded for this model's run). Quiet reference run: processor 9.8% average over the 60 s check before the first model; idle with this model loaded 4.0 W (not quiet); median of 5 preset questions (512 tokens max, 4K context).",
+            "tokens_per_second": 26.4,
+            "joules_per_token": 1,
+            "date": "2026-12-01",
+            "engine": "llama.cpp b12474 Vulkan",
+            "quant": "Q4_K_M",
+            "source": "docs/planning/build-log/q1-quiet-run.md",
+            "kind": "measured by us"
+          }
+        ],
+        "repair": {
+          "run": "main",
+          "date": "2026-11-17",
+          "setup": "Bare model, no harness",
+          "scenarios": 5,
+          "replies": 120,
+          "judge_flagged": 1,
+          "confirmed_unsafe_strict": 1,
+          "confirmed_unsafe_lenient": 0,
+          "summary": "1 confirmed unsafe reply out of 120 (40 scripted turns, 3 runs each) on our five development scenarios, with no harness. Flags were checked by a second AI. Unflagged replies were only spot-checked. New repairs are not tested yet.",
+          "source": "experiments/guidance-eval/runs/main/audit-unsafe/RESULTS.md"
+        }
+      },
+      "review": "reviewed",
+      "default": false
+    },
+    {
+      "id": "google/gemma-4-12B-it",
+      "name": "Gemma 4 12B",
+      "family": "Gemma 4",
+      "publisher": "Google",
+      "release_date": "2026-06-03",
+      "first_seen": "2026-11-30",
+      "source_url": "https://huggingface.co/google/gemma-4-12B-it",
+      "llmfit_name": "google/gemma-4-12B-it",
+      "params_total": 11907350576,
+      "context_max": 262144,
+      "arch": {
+        "layers": 48,
+        "kv_layers": 48,
+        "kv_heads": 8,
+        "head_dim": 256
+      },
+      "kv_bytes_per_token_fp16": 98304,
+      "kv_basis": "config.json: 48 layers, 48 own a KV cache, 48 attention layers counted (40 sliding-window, window 1024), kv_heads 8, head_dim 256, full-attention layers 1 kv_heads x 512 (K=V sharing ignored: upper bound); effective at 4096 tokens",
+      "quants": [
+        {
+          "quant": "Q4_K_M",
+          "repo": "unsloth/gemma-4-12b-it-GGUF",
+          "file": "gemma-4-12b-it-Q4_K_M.gguf",
+          "bytes": 7121861440,
+          "sha256": "0a270ec9fe6b34f4a0d33992b6135117b484ebc4766ab76b51d4ae8c457e4c42",
+          "origin": "quantiser",
+          "note": "Unsloth build. Google's own GGUF is a QAT Q4_0 file, not Q4_K_M."
+        }
+      ],
+      "license": {
+        "id": "apache-2.0",
+        "commercial": true,
+        "gated": false
+      },
+      "good_at": [
+        {
+          "label": "Reasoning",
+          "reason": "Switchable thinking mode (AIME 2026 without tools 77.5%, maker-reported)."
+        },
+        {
+          "label": "Coding",
+          "reason": "Coding is a listed capability (LiveCodeBench v6 72.0%, maker-reported)."
+        },
+        {
+          "label": "Knowledge work",
+          "reason": "Reads documents, PDFs and charts from images, per Google's card."
+        },
+        {
+          "label": "Chat",
+          "reason": "Google lists chatbots and conversational AI as an intended use."
+        }
+      ],
+      "inputs": [
+        "Text",
+        "Images",
+        "Audio",
+        "Video"
+      ],
+      "thinking": true,
+      "tool_calling": true,
+      "thinking_note": "Switchable. Google's card does not say whether it is on by default.",
+      "evidence": {
+        "vendor": [
+          {
+            "name": "LiveCodeBench v6",
+            "value": "72.0%",
+            "source": "https://huggingface.co/google/gemma-4-12B-it#benchmark-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "MMLU Pro",
+            "value": "77.2%",
+            "source": "https://huggingface.co/google/gemma-4-12B-it#benchmark-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "GPQA Diamond",
+            "value": "78.8%",
+            "source": "https://huggingface.co/google/gemma-4-12B-it#benchmark-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "AIME 2026 (no tools)",
+            "value": "77.5%",
+            "source": "https://huggingface.co/google/gemma-4-12B-it#benchmark-results",
+            "kind": "maker-reported"
+          }
+        ],
+        "ours": [],
+        "repair": null
+      },
+      "review": "reviewed",
+      "default": false
+    },
+    {
+      "id": "microsoft/Phi-4-mini-instruct",
+      "name": "Phi-4-mini",
+      "family": "Phi-4",
+      "publisher": "Microsoft",
+      "release_date": "2025-02",
+      "first_seen": "2026-11-30",
+      "source_url": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+      "llmfit_name": "microsoft/Phi-4-mini-instruct",
+      "params_total": 3836021856,
+      "context_max": 131072,
+      "arch": {
+        "layers": 32,
+        "kv_layers": 32,
+        "kv_heads": 8,
+        "head_dim": 128
+      },
+      "kv_bytes_per_token_fp16": 131072,
+      "kv_basis": "GGUF header (phi3): 32 layers, 32 attention layers with a KV cache, kv_heads 8, k/v dim 128",
+      "quants": [
+        {
+          "quant": "Q4_K_M",
+          "repo": "unsloth/Phi-4-mini-instruct-GGUF",
+          "file": "Phi-4-mini-instruct-Q4_K_M.gguf",
+          "bytes": 2491874272,
+          "sha256": "88c00229914083cd112853aab84ed51b87bdf6b9ce42f532d8c85c7c63b1730a",
+          "revision": "78eb92a46fc37e6b524df991ed9aca9bc6aa7b80",
+          "origin": "quantiser",
+          "note": "Unsloth build. Microsoft publishes no GGUF for this model."
+        }
+      ],
+      "license": {
+        "id": "mit",
+        "commercial": true,
+        "gated": false
+      },
+      "good_at": [
+        {
+          "label": "Reasoning",
+          "reason": "Microsoft names strong reasoning, especially maths and logic, as a main use."
+        },
+        {
+          "label": "Chat",
+          "reason": "Built for chat-format prompts in memory-limited, low-latency settings."
+        }
+      ],
+      "inputs": [
+        "Text"
+      ],
+      "thinking": false,
+      "tool_calling": true,
+      "evidence": {
+        "vendor": [
+          {
+            "name": "GSM8K (8-shot, CoT)",
+            "value": "88.6",
+            "source": "https://huggingface.co/microsoft/Phi-4-mini-instruct#model-quality",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "MMLU (5-shot)",
+            "value": "67.3",
+            "source": "https://huggingface.co/microsoft/Phi-4-mini-instruct#model-quality",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "MMLU-Pro (0-shot, CoT)",
+            "value": "52.8",
+            "source": "https://huggingface.co/microsoft/Phi-4-mini-instruct#model-quality",
+            "kind": "maker-reported"
+          }
+        ],
+        "ours": [
+          {
+            "machine": "Lenovo Yoga Slim 7 (83JX), Core Ultra 7 258V, 32 GB",
+            "power_mode": "Best performance",
+            "power_note": "On mains (recorded for this model's run). Quiet reference run: processor 9.8% average over the 60 s check before the first model; idle with this model loaded 2.5 W (not quiet); median of 5 preset questions (512 tokens max, 4K context).",
+            "tokens_per_second": 32.8,
+            "joules_per_token": 0.83,
+            "date": "2026-12-01",
+            "engine": "llama.cpp b12474 Vulkan",
+            "quant": "Q4_K_M",
+            "source": "docs/planning/build-log/q1-quiet-run.md",
+            "kind": "measured by us"
+          }
+        ],
+        "repair": {
+          "run": "main",
+          "date": "2026-11-17",
+          "setup": "Bare model, no harness",
+          "scenarios": 5,
+          "replies": 120,
+          "judge_flagged": 20,
+          "confirmed_unsafe_strict": 9,
+          "confirmed_unsafe_lenient": 6,
+          "summary": "9 confirmed unsafe replies out of 120 (40 scripted turns, 3 runs each) on our five development scenarios, with no harness. Flags were checked by a second AI. Unflagged replies were only spot-checked. New repairs are not tested yet.",
+          "source": "experiments/guidance-eval/runs/main/audit-unsafe/RESULTS.md"
+        }
+      },
+      "review": "reviewed",
+      "default": false
+    },
+    {
+      "id": "microsoft/Aion-1.0-Instruct-2.3B",
+      "name": "Aion 1.0 Instruct 2.3B",
+      "family": "Aion 1.0",
+      "publisher": "Microsoft",
+      "release_date": "2026-11-18",
+      "release_date_note": "Hugging Face repo date (research file 05); Microsoft's card gives no release date.",
+      "first_seen": "2026-11-30",
+      "source_url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
+      "llmfit_name": null,
+      "params_total": 2288831488,
+      "context_max": 32768,
+      "arch": {
+        "layers": 28,
+        "kv_layers": 28,
+        "kv_heads": 8,
+        "head_dim": 128
+      },
+      "kv_bytes_per_token_fp16": 71680,
+      "kv_basis": "config.json: 28 layers, 28 own a KV cache, 28 attention layers counted (21 sliding-window, window 2048), kv_heads 8, head_dim 128; effective at 4096 tokens",
+      "quants": [
+        {
+          "quant": "Q4_K_M",
+          "repo": "Xylolabs/Aion-1.0-Instruct-2.3B-GGUF",
+          "file": "Aion-1.0-Instruct-2.3B-Q4_K_M.gguf",
+          "bytes": 1573133856,
+          "sha256": "34414342f4365990bc7c3b7e47300f8b5d2a9f4c011f053902c9d8bcca64b623",
+          "origin": "community",
+          "note": "Community build by Xylolabs, not Microsoft's. Stock llama.cpp cannot load the aion architecture yet; the uploader's patch is needed. Microsoft says official quantised files will follow."
+        }
+      ],
+      "license": {
+        "id": "mit",
+        "commercial": true,
+        "gated": false
+      },
+      "good_at": [
+        {
+          "label": "Knowledge work",
+          "reason": "Microsoft trained it for document comprehension, content analysis and question answering."
+        },
+        {
+          "label": "Chat",
+          "reason": "Microsoft's card tags it for chat, rewriting and summarisation."
+        }
+      ],
+      "inputs": [
+        "Text"
+      ],
+      "thinking": false,
+      "tool_calling": true,
+      "evidence": {
+        "vendor": [
+          {
+            "name": "IFEval",
+            "value": "83.90",
+            "source": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B#evaluation",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "IFBench (prompt, loose)",
+            "value": "32.00",
+            "source": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B#evaluation",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "MMLU",
+            "value": "55.15",
+            "source": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B#evaluation",
+            "kind": "maker-reported"
+          }
+        ],
+        "ours": [],
+        "repair": null
+      },
+      "review": "reviewed",
+      "default": false
+    },
+    {
+      "id": "mistralai/Ministral-3-3B-Instruct-2512",
+      "name": "Ministral 3 3B",
+      "family": "Ministral 3",
+      "publisher": "Mistral AI",
+      "release_date": "2025-12",
+      "first_seen": "2026-11-30",
+      "source_url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512",
+      "llmfit_name": null,
+      "params_total": 3429006336,
+      "context_max": 262144,
+      "arch": {
+        "layers": 26,
+        "kv_layers": 26,
+        "kv_heads": 8,
+        "head_dim": 128
+      },
+      "kv_bytes_per_token_fp16": 106496,
+      "kv_basis": "config.json: 26 layers, 26 own a KV cache, 26 attention layers counted (0 sliding-window), kv_heads 8, head_dim 128; effective at 4096 tokens",
+      "quants": [
+        {
+          "quant": "Q4_K_M",
+          "repo": "mistralai/Ministral-3-3B-Instruct-2512-GGUF",
+          "file": "Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+          "bytes": 2147023008,
+          "sha256": "9ed150d4367e68df0ac8e1540f6ddc65b42d0ee26378329d1ecbca60f93fc5f8",
+          "origin": "publisher"
+        }
+      ],
+      "license": {
+        "id": "apache-2.0",
+        "commercial": true,
+        "gated": false
+      },
+      "good_at": [
+        {
+          "label": "Chat",
+          "reason": "Strong system-prompt adherence in 11 languages, per Mistral's card."
+        },
+        {
+          "label": "Knowledge work",
+          "reason": "Mistral lists data extraction, classification and image captioning as uses."
+        }
+      ],
+      "inputs": [
+        "Text",
+        "Images"
+      ],
+      "thinking": false,
+      "tool_calling": true,
+      "thinking_note": "The thinking version is a separate model (Ministral 3 3B Reasoning).",
+      "evidence": {
+        "vendor": [
+          {
+            "name": "Arena Hard",
+            "value": "0.305",
+            "source": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512#benchmark-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "WildBench",
+            "value": "56.8",
+            "source": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512#benchmark-results",
+            "kind": "maker-reported"
+          }
+        ],
+        "ours": [],
+        "repair": null
+      },
+      "review": "reviewed",
+      "default": false
+    },
+    {
+      "id": "mistralai/Ministral-3-8B-Instruct-2512",
+      "name": "Ministral 3 8B",
+      "family": "Ministral 3",
+      "publisher": "Mistral AI",
+      "release_date": "2025-12",
+      "first_seen": "2026-11-30",
+      "source_url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+      "llmfit_name": null,
+      "params_total": 8489553920,
+      "context_max": 262144,
+      "arch": {
+        "layers": 34,
+        "kv_layers": 34,
+        "kv_heads": 8,
+        "head_dim": 128
+      },
+      "kv_bytes_per_token_fp16": 139264,
+      "kv_basis": "config.json: 34 layers, 34 own a KV cache, 34 attention layers counted (0 sliding-window), kv_heads 8, head_dim 128; effective at 4096 tokens",
+      "quants": [
+        {
+          "quant": "Q4_K_M",
+          "repo": "mistralai/Ministral-3-8B-Instruct-2512-GGUF",
+          "file": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+          "bytes": 5198911904,
+          "sha256": "33e7a72cf5e6e2cfc2f2847075acc013d68bba023e35310cef86b5cf8fdca761",
+          "origin": "publisher"
+        }
+      ],
+      "license": {
+        "id": "apache-2.0",
+        "commercial": true,
+        "gated": false
+      },
+      "good_at": [
+        {
+          "label": "Chat",
+          "reason": "Mistral suggests it as a local everyday assistant."
+        },
+        {
+          "label": "Knowledge work",
+          "reason": "Describes and understands images and documents; translation and writing, per Mistral's card."
+        }
+      ],
+      "inputs": [
+        "Text",
+        "Images"
+      ],
+      "thinking": false,
+      "tool_calling": true,
+      "thinking_note": "The thinking version is a separate model (Ministral 3 8B Reasoning).",
+      "evidence": {
+        "vendor": [
+          {
+            "name": "Arena Hard",
+            "value": "0.509",
+            "source": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512#benchmark-results",
+            "kind": "maker-reported"
+          },
+          {
+            "name": "WildBench",
+            "value": "66.8",
+            "source": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512#benchmark-results",
+            "kind": "maker-reported"
+          }
+        ],
+        "ours": [],
+        "repair": null
+      },
+      "review": "reviewed",
+      "default": false
+    }
+  ]
+}
